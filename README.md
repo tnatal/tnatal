@@ -1,17 +1,4 @@
-## Hi there, I'm Thiago Natal! 👋
+# Tnatal Portfolio
 
-- 🌱 I’m currently learning Game Gevelopment
-- 😄 Pronouns: He/Him
-
-<!--
-**tnatal/tnatal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- ⚡ Fun fact: ...
--->
+## Hey, I'm Thiago Natal! 👋
+This is my working in progress portfolio.
